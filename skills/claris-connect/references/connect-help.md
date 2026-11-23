@@ -12,7 +12,7 @@
 - [Adding a Claris Studio connector action](https://help.claris.com/markdown/en/connect-help/add-studio-action.md) (modified: 2025-03-20T10:04-07:00)
 - [Adding a Claris Studio connector trigger](https://help.claris.com/markdown/en/connect-help/add-studio-trigger.md) (modified: 2025-03-20T10:04-07:00)
 - [Using approvals](https://help.claris.com/markdown/en/connect-help/approvals.md) (modified: 2021-05-03T15:31-07:00)
-- [Uploading school data to Apple School Manager](https://help.claris.com/markdown/en/connect-help/connect-asm-csv-sftp.md) (modified: 2024-09-20T17:52-07:00)
+- [Uploading school data to Apple School Manager](https://help.claris.com/markdown/en/connect-help/connect-asm-csv-sftp.md) (modified: 2026-11-18T09:09-08:00)
 - [About Apple School Manager users in Claris Connect](https://help.claris.com/markdown/en/connect-help/connect-asm-users.md) (modified: 2024-09-20T17:52-07:00)
 - [Claris Connect concepts](https://help.claris.com/markdown/en/connect-help/connect-concepts.md) (modified: 2025-01-14T15:27-08:00)
 - [Connecting to Claris apps](https://help.claris.com/markdown/en/connect-help/connect-to-claris-and-filemaker-apps.md) (modified: 2026-07-16T08:48-07:00)

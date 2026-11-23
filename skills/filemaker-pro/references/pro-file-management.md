@@ -15,7 +15,7 @@
 - [Example backup script](https://help.claris.com/markdown/en/pro-help/example-backup-script.md) (modified: 2023-04-24T17:12-07:00)
 - [Working with favorite files and hosts](https://help.claris.com/markdown/en/pro-help/favorite-files-hosts.md) (modified: 2026-06-09T08:48-07:00)
 - [Checking file consistency](https://help.claris.com/markdown/en/pro-help/file-consistency.md) (modified: 2023-04-24T17:12-07:00)
-- [Setting file options](https://help.claris.com/markdown/en/pro-help/file-options.md) (modified: 2026-06-09T08:48-07:00)
+- [Setting file options](https://help.claris.com/markdown/en/pro-help/file-options.md) (modified: 2026-10-19T11:03-07:00)
 - [Displaying databases in Kiosk mode](https://help.claris.com/markdown/en/pro-help/kiosk-mode.md) (modified: 2024-11-06T08:49-08:00)
 - [Maintaining and recovering FileMaker Pro databases](https://help.claris.com/markdown/en/pro-help/maintaining-recovering-databases.md) (modified: 2023-04-24T17:12-07:00)
 - [Opening and managing files](https://help.claris.com/markdown/en/pro-help/opening-managing-files.md) (modified: 2024-11-06T08:49-08:00)
