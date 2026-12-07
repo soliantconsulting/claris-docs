@@ -4,7 +4,7 @@
 
 
 - [Aggregate functions](https://help.claris.com/markdown/en/pro-help/aggregate-functions.md) (modified: 2026-08-05T10:52-07:00)
-- [Artificial intelligence functions](https://help.claris.com/markdown/en/pro-help/artificial-intelligence-functions.md) (modified: 2026-06-09T08:48-07:00)
+- [Artificial intelligence functions](https://help.claris.com/markdown/en/pro-help/artificial-intelligence-functions.md) (modified: 2026-11-20T07:44-08:00)
 - [Container functions](https://help.claris.com/markdown/en/pro-help/container-functions.md) (modified: 2026-06-09T08:48-07:00)
 - [Custom function dependency rules](https://help.claris.com/markdown/en/pro-help/custom-function-dependency.md) (modified: 2024-11-06T08:49-08:00)
 - [About custom functions](https://help.claris.com/markdown/en/pro-help/custom-functions.md) (modified: 2024-11-06T08:49-08:00)
@@ -28,5 +28,5 @@
 - [Time functions](https://help.claris.com/markdown/en/pro-help/time-functions.md) (modified: 2026-06-09T08:48-07:00)
 - [Timestamp functions](https://help.claris.com/markdown/en/pro-help/timestamp-functions.md) (modified: 2026-06-09T08:48-07:00)
 - [Trigonometric functions](https://help.claris.com/markdown/en/pro-help/trigonometric-functions.md) (modified: 2026-06-09T08:48-07:00)
-- [Using custom functions](https://help.claris.com/markdown/en/pro-help/using-custom-functions.md) (modified: 2026-06-09T08:48-07:00)
+- [Using custom functions](https://help.claris.com/markdown/en/pro-help/using-custom-functions.md) (modified: 2026-11-20T07:44-08:00)
 - [Working with formulas and functions](https://help.claris.com/markdown/en/pro-help/working-with-formulas-functions.md) (modified: 2023-04-24T17:12-07:00)

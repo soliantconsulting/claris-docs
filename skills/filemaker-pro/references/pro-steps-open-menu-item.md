@@ -13,6 +13,6 @@
 - [Open Manage Database](https://help.claris.com/markdown/en/pro-help/open-manage-database.md) (modified: 2025-11-20T08:59-08:00)
 - [Open Manage Layouts](https://help.claris.com/markdown/en/pro-help/open-manage-layouts.md) (modified: 2020-10-19T14:43-07:00)
 - [Open Manage Themes](https://help.claris.com/markdown/en/pro-help/open-manage-themes.md) (modified: 2025-11-20T08:59-08:00)
-- [Open Manage Value Lists](https://help.claris.com/markdown/en/pro-help/open-manage-value-lists.md) (modified: 2025-11-20T08:59-08:00)
+- [Open Manage Value Lists](https://help.claris.com/markdown/en/pro-help/open-manage-value-lists.md) (modified: 2026-11-20T16:20-08:00)
 - [Open Script Workspace](https://help.claris.com/markdown/en/pro-help/open-script-workspace.md) (modified: 2020-10-19T14:43-07:00)
 - [Open Sharing](https://help.claris.com/markdown/en/pro-help/open-sharing.md) (modified: 2025-11-20T08:59-08:00)

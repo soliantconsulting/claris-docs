@@ -3,12 +3,12 @@
 # FileMaker Server Help — Databases & Hosting
 
 
-- [Administering databases](https://help.claris.com/markdown/en/server-help/admin-databases.md) (modified: 2025-07-08T08:33-07:00)
+- [Administering databases](https://help.claris.com/markdown/en/server-help/admin-databases.md) (modified: 2026-11-06T10:54-08:00)
 - [Database and backup folder settings](https://help.claris.com/markdown/en/server-help/config-dbserver-folder-settings.md) (modified: 2024-11-06T08:49-08:00)
 - [Database and backup folders](https://help.claris.com/markdown/en/server-help/config-dbserver-folders.md) (modified: 2026-06-09T08:48-07:00)
 - [Setting up an additional database folder](https://help.claris.com/markdown/en/server-help/config-folders-additional.md) (modified: 2024-11-06T08:49-08:00)
 - [Setting the default backup folder](https://help.claris.com/markdown/en/server-help/config-folders-backup.md) (modified: 2024-11-06T08:49-08:00)
-- [Setting up a progressive backup folder](https://help.claris.com/markdown/en/server-help/config-folders-progressive.md) (modified: 2026-06-09T08:48-07:00)
+- [Setting up a progressive backup folder](https://help.claris.com/markdown/en/server-help/config-folders-progressive.md) (modified: 2026-11-04T13:51-08:00)
 - [Web publishing settings](https://help.claris.com/markdown/en/server-help/config-web-publishing.md) (modified: 2024-11-06T08:49-08:00)
 - [OData API settings](https://help.claris.com/markdown/en/server-help/config-webpub-fm-odata-api.md) (modified: 2024-06-04T08:10-07:00)
 - [FileMaker Data API settings](https://help.claris.com/markdown/en/server-help/config-webpub-fmdapi.md) (modified: 2024-02-01T13:02-08:00)
@@ -27,7 +27,7 @@
 - [Hosting databases for OData access](https://help.claris.com/markdown/en/server-help/hostdb-fm-odata-api.md) (modified: 2024-06-04T08:10-07:00)
 - [Hosting databases for FileMaker Data API access](https://help.claris.com/markdown/en/server-help/hostdb-fmdapi.md) (modified: 2024-02-01T13:02-08:00)
 - [Hosting PHP websites](https://help.claris.com/markdown/en/server-help/hostdb-phps.md) (modified: 2026-06-09T08:48-07:00)
-- [Uploading database files manually](https://help.claris.com/markdown/en/server-help/hostdb-upload-manual.md) (modified: 2026-06-09T08:48-07:00)
+- [Uploading database files manually](https://help.claris.com/markdown/en/server-help/hostdb-upload-manual.md) (modified: 2026-11-11T12:57-08:00)
 - [Uploading database files using FileMaker Pro](https://help.claris.com/markdown/en/server-help/hostdb-upload-pro.md) (modified: 2024-02-01T13:02-08:00)
 - [Verifying a database is available from FileMaker Pro](https://help.claris.com/markdown/en/server-help/hostdb-verify-pro.md) (modified: 2023-04-24T17:12-07:00)
 - [Verifying databases are available to FileMaker clients](https://help.claris.com/markdown/en/server-help/hostdb-verify.md) (modified: 2024-02-01T13:02-08:00)

@@ -3,7 +3,7 @@
 # FileMaker Pro — Script Triggers
 
 
-- [Actions that don't activate script triggers](https://help.claris.com/markdown/en/pro-help/actions-dont-activate-triggers.md) (modified: 2026-11-10T15:37-08:00)
+- [Actions that don't activate script triggers](https://help.claris.com/markdown/en/pro-help/actions-dont-activate-triggers.md) (modified: 2026-12-01T09:15-08:00)
 - [File script triggers](https://help.claris.com/markdown/en/pro-help/file-script-triggers.md) (modified: 2026-08-05T10:52-07:00)
 - [Layout script triggers](https://help.claris.com/markdown/en/pro-help/layout-script-triggers.md) (modified: 2026-08-05T10:52-07:00)
 - [Object script triggers](https://help.claris.com/markdown/en/pro-help/object-script-triggers.md) (modified: 2026-06-09T08:48-07:00)

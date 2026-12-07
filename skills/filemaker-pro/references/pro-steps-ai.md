@@ -9,7 +9,7 @@
 - [Configure RAG Account](https://help.claris.com/markdown/en/pro-help/configure-rag-account.md) (modified: 2025-08-04T17:05-07:00)
 - [Configure Regression Model](https://help.claris.com/markdown/en/pro-help/configure-regression-model.md) (modified: 2026-06-09T08:48-07:00)
 - [Fine-Tune Model](https://help.claris.com/markdown/en/pro-help/fine-tune-model.md) (modified: 2026-06-09T08:48-07:00)
-- [Generate Response from Model](https://help.claris.com/markdown/en/pro-help/generate-response-from-model.md) (modified: 2026-06-09T08:48-07:00)
+- [Generate Response from Model](https://help.claris.com/markdown/en/pro-help/generate-response-from-model.md) (modified: 2026-12-01T12:02-08:00)
 - [Insert Embedding in Found Set](https://help.claris.com/markdown/en/pro-help/insert-embedding-in-found-set.md) (modified: 2026-06-09T08:48-07:00)
 - [Insert Embedding](https://help.claris.com/markdown/en/pro-help/insert-embedding.md) (modified: 2026-06-09T08:48-07:00)
 - [Perform Find by Natural Language](https://help.claris.com/markdown/en/pro-help/perform-find-by-natural-language.md) (modified: 2026-10-12T12:12-07:00)

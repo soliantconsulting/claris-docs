@@ -26,7 +26,7 @@
 - [Performing a quick find in Browse mode](https://help.claris.com/markdown/en/pro-help/performing-a-quick-find.md) (modified: 2026-06-09T08:48-07:00)
 - [Saving a find request](https://help.claris.com/markdown/en/pro-help/saving-find-request.md) (modified: 2020-10-19T14:43-07:00)
 - [Selecting the current record](https://help.claris.com/markdown/en/pro-help/selecting-current-record.md) (modified: 2023-04-24T17:12-07:00)
-- [Options for sorting records](https://help.claris.com/markdown/en/pro-help/sorting-records-options.md) (modified: 2026-06-09T08:48-07:00)
+- [Options for sorting records](https://help.claris.com/markdown/en/pro-help/sorting-records-options.md) (modified: 2026-11-20T16:20-08:00)
 - [Sorting records](https://help.claris.com/markdown/en/pro-help/sorting-records.md) (modified: 2026-06-09T08:48-07:00)
 - [Specify Find Requests and Edit Find Request dialog boxes](https://help.claris.com/markdown/en/pro-help/specify-edit-find-requests.md) (modified: 2024-06-04T08:10-07:00)
 - [Viewing records as a form, list, or table](https://help.claris.com/markdown/en/pro-help/viewing-records.md) (modified: 2026-06-09T08:48-07:00)

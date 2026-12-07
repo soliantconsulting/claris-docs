@@ -5,10 +5,10 @@
 
 - [Accounts script steps](https://help.claris.com/markdown/en/pro-help/accounts-script-steps.md) (modified: 2026-06-09T08:48-07:00)
 - [Artificial intelligence script steps](https://help.claris.com/markdown/en/pro-help/artificial-intelligence-script-steps.md) (modified: 2026-06-09T08:48-07:00)
-- [Control script steps](https://help.claris.com/markdown/en/pro-help/control-script-steps.md) (modified: 2026-11-11T09:15-08:00)
+- [Control script steps](https://help.claris.com/markdown/en/pro-help/control-script-steps.md) (modified: 2026-11-20T07:44-08:00)
 - [Disabling script steps](https://help.claris.com/markdown/en/pro-help/disabling-script-steps.md) (modified: 2025-11-20T08:59-08:00)
 - [Editing script steps](https://help.claris.com/markdown/en/pro-help/editing-script-steps.md) (modified: 2026-06-09T08:48-07:00)
-- [Fields script steps](https://help.claris.com/markdown/en/pro-help/fields-script-steps.md) (modified: 2026-06-09T08:48-07:00)
+- [Fields script steps](https://help.claris.com/markdown/en/pro-help/fields-script-steps.md) (modified: 2026-12-01T09:15-08:00)
 - [Files script steps](https://help.claris.com/markdown/en/pro-help/files-script-steps.md) (modified: 2026-06-09T08:48-07:00)
 - [Found Sets script steps](https://help.claris.com/markdown/en/pro-help/found-sets-script-steps.md) (modified: 2026-06-09T08:48-07:00)
 - [Miscellaneous script steps](https://help.claris.com/markdown/en/pro-help/miscellaneous-script-steps.md) (modified: 2026-06-09T08:48-07:00)

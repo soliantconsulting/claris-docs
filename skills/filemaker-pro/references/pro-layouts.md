@@ -76,7 +76,7 @@
 - [Defining page breaks and numbering](https://help.claris.com/markdown/en/pro-help/page-breaks-numbering.md) (modified: 2023-04-24T17:12-07:00)
 - [Specifying page margins](https://help.claris.com/markdown/en/pro-help/page-margins.md) (modified: 2023-04-24T17:12-07:00)
 - [Working with panel controls on layouts](https://help.claris.com/markdown/en/pro-help/panel-controls.md) (modified: 2023-04-24T17:12-07:00)
-- [Placing and removing fields on a layout](https://help.claris.com/markdown/en/pro-help/placing-removing-fields.md) (modified: 2026-06-09T08:48-07:00)
+- [Placing and removing fields on a layout](https://help.claris.com/markdown/en/pro-help/placing-removing-fields.md) (modified: 2026-11-20T16:20-08:00)
 - [Working with popovers on layouts](https://help.claris.com/markdown/en/pro-help/popovers.md) (modified: 2023-04-24T17:12-07:00)
 - [Protecting objects from change](https://help.claris.com/markdown/en/pro-help/protecting-objects-from-change.md) (modified: 2026-06-09T08:48-07:00)
 - [Resizing layout parts](https://help.claris.com/markdown/en/pro-help/resizing-layout-parts.md) (modified: 2026-06-09T08:48-07:00)
