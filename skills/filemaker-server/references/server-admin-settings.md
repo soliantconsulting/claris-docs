@@ -34,7 +34,7 @@
 - [Hosting databases](https://help.claris.com/markdown/en/server-help/hostdb.md) (modified: 2024-02-01T13:02-08:00)
 - [Hosting websites](https://help.claris.com/markdown/en/server-help/hostsite.md) (modified: 2026-06-09T08:48-07:00)
 - [Claris FileMaker Server Help](https://help.claris.com/markdown/en/server-help/index.md) (modified: 2024-11-19T13:54-08:00)
-- [License settings](https://help.claris.com/markdown/en/server-help/license-settings.md) (modified: 2025-07-08T08:33-07:00)
+- [License settings](https://help.claris.com/markdown/en/server-help/license-settings.md) (modified: 2026-12-07T15:49-08:00)
 - [About the license](https://help.claris.com/markdown/en/server-help/license.md) (modified: 2024-02-01T13:02-08:00)
 - [Managing remote backup](https://help.claris.com/markdown/en/server-help/manage-remote-backup.md) (modified: 2026-11-11T11:57-08:00)
 - [Preserving remote backups](https://help.claris.com/markdown/en/server-help/preserve-remote-backups.md) (modified: 2026-11-11T11:57-08:00)
